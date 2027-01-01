@@ -1,22 +1,23 @@
 {
-  "ModId": "p5rpc.bgm.phantomoverroyaldays.redux",
-  "ModName": "Phantom Over Royal Days Redux",
+  "ModId": "p5rpc.originalp5opening",
+  "ModName": "Original P5 Opening",
   "ModAuthor": "phnthnhnm",
-  "ModVersion": "1.0.0",
-  "ModDescription": "Makes Phantom play instead of Royal Days on the title screen. Based on Phantom Over Royal Days by SecreC.",
-  "ModDll": "p5rpc.bgm.phantomoverroyaldays-redux.dll",
+  "ModVersion": "1.1.0",
+  "ModDescription": "Restores Phantom on the title screen and swaps the opening movie to the original Persona 5 opening. For P5R 1.04. Based on Phantom Over Royal Days by SecreC.",
+  "ModDll": "p5rpc.originalp5opening.dll",
   "ModIcon": "Preview.png",
   "ModR2RManagedDll32": "",
   "ModR2RManagedDll64": "",
   "ModNativeDll32": "",
   "ModNativeDll64": "",
   "Tags": [
-    "Audio"
+    "Audio",
+    "Movies"
   ],
   "CanUnload": false,
   "HasExports": false,
   "IsLibrary": false,
-  "ReleaseMetadataFileName": "p5rpc.bgm.phantomoverroyaldays-redux.ReleaseMetadata.json",
+  "ReleaseMetadataFileName": "p5rpc.originalp5opening.ReleaseMetadata.json",
   "IgnoreRegexes": [
     ".*\\.json"
   ],
@@ -52,5 +53,5 @@
   "SupportedAppId": [
     "p5r.exe"
   ],
-  "ProjectUrl": "https://github.com/phnthnhnm/p5rpc.bgm.phantomoverroyaldays-redux"
+  "ProjectUrl": "https://github.com/phnthnhnm/p5rpc.originalp5opening"
 }

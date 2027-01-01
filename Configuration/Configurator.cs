@@ -1,6 +1,6 @@
 using Reloaded.Mod.Interfaces;
 
-namespace P5RPC.Bgm.PhantomOverRoyalDaysRedux.Configuration;
+namespace P5RPC.OriginalP5Opening.Configuration;
 
 public class Configurator : IConfiguratorV3
 {

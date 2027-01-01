@@ -1,7 +1,7 @@
 using System.ComponentModel;
-using P5RPC.Bgm.PhantomOverRoyalDaysRedux.Configuration;
+using P5RPC.OriginalP5Opening.Configuration;
 
-namespace P5RPC.Bgm.PhantomOverRoyalDaysRedux;
+namespace P5RPC.OriginalP5Opening;
 
 public class Config : Configurable<Config>
 {

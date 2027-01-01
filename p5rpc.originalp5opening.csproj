@@ -9,9 +9,9 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Deterministic>true</Deterministic>
     <DebugType>portable</DebugType>
-    <AssemblyName>p5rpc.bgm.phantomoverroyaldays-redux</AssemblyName>
-    <RootNamespace>P5RPC.Bgm.PhantomOverRoyalDaysRedux</RootNamespace>
-    <OutputPath Condition="'$(RELOADEDIIMODS)' != ''">$(RELOADEDIIMODS)\p5rpc.bgm.phantomoverroyaldays-redux\</OutputPath>
+    <AssemblyName>p5rpc.originalp5opening</AssemblyName>
+    <RootNamespace>P5RPC.OriginalP5Opening</RootNamespace>
+    <OutputPath Condition="'$(RELOADEDIIMODS)' != ''">$(RELOADEDIIMODS)\p5rpc.originalp5opening\</OutputPath>
     <OutputPath Condition="'$(RELOADEDIIMODS)' == ''">bin\$(Configuration)\mod\</OutputPath>
   </PropertyGroup>
 

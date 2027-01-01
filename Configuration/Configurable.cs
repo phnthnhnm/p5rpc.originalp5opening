@@ -3,7 +3,7 @@ using System.Text.Json;
 using System.Text.Json.Serialization;
 using Reloaded.Mod.Interfaces;
 
-namespace P5RPC.Bgm.PhantomOverRoyalDaysRedux.Configuration;
+namespace P5RPC.OriginalP5Opening.Configuration;
 
 public class Configurable<TParentType> : IUpdatableConfigurable where TParentType : Configurable<TParentType>, new()
 {
