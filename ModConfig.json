@@ -16,7 +16,7 @@
   "CanUnload": false,
   "HasExports": false,
   "IsLibrary": false,
-  "ReleaseMetadataFileName": "",
+  "ReleaseMetadataFileName": "p5rpc.bgm.phantomoverroyaldays-redux.ReleaseMetadata.json",
   "IgnoreRegexes": [
     ".*\\.json"
   ],
@@ -26,6 +26,10 @@
     "ModConfig\\.json"
   ],
   "PluginData": {
+    "GameBanana": {
+      "ItemType": "Mod",
+      "ItemId": 768266
+    },
     "GitHubDependencies": {
       "IdToConfigMap": {
         "Reloaded.Memory.SigScan.ReloadedII": {

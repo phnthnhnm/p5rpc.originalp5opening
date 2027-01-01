@@ -4,6 +4,8 @@ Replaces "Royal Days" with "Phantom" on the Persona 5 Royal title screen. Suppor
 
 Based on [Phantom Over Royal Days](https://github.com/Secre-C/p5rpc.bgm.phantomoverroyaldays) by SecreC.
 
+[GameBanana page](https://gamebanana.com/mods/768266)
+
 ## Install
 
 1. Install [Reloaded II](https://reloaded-project.github.io/Reloaded-II/).
